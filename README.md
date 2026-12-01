@@ -38,6 +38,8 @@ number was `3.218`; using consistent m/s units with the same undocumented
 surrogate gives `3218.384`. Version 2 removes that equation rather than hiding
 the mismatch behind a new calibration.
 
+The [secondary threshold sensitivity audit](docs/PROXY_THRESHOLD_SENSITIVITY.md) reports counts at six ratio thresholds without altering the original twofold decision rule.
+
 ## What is computed
 
 For each synthetic spectrum, Gaussian intrinsic lines are convolved with a
