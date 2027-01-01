@@ -1,0 +1,46 @@
+{
+  "input": "research/results/proxy-audit.csv",
+  "input_git_blob": "e6b8b3e0040dde1fce4cea4b756abc667b9cf49a",
+  "input_sha256": "381eca4043ca0b63b1455bec15cd377cd1b5cb15e2fc298fec5993428a564cb1",
+  "question": "Where the legacy precision proxy overstates the resolving-power benefit",
+  "method": "Within each intrinsic width, depth and line-count stratum, compare exact and proxy gain between minimum and maximum resolving power, then aggregate by width.",
+  "headline": "Evaluated 36 matched line-profile strata across 4 intrinsic-width values; proxy/exact gain ratio spans 0.546–4.368 across width-bin medians.",
+  "columns": [
+    "Intrinsic FWHM km/s",
+    "Strata",
+    "Median exact gain",
+    "Median proxy gain",
+    "Median proxy/exact"
+  ],
+  "rows": [
+    [
+      1,
+      9,
+      11.453,
+      6.25,
+      0.546
+    ],
+    [
+      2.5,
+      9,
+      5.271,
+      6.25,
+      1.186
+    ],
+    [
+      5,
+      9,
+      2.488,
+      6.25,
+      2.512
+    ],
+    [
+      10,
+      9,
+      1.431,
+      6.25,
+      4.368
+    ]
+  ],
+  "boundary": "The grid is simulated and depends on stipulated photon counts and profile assumptions, not measured instrument performance."
+}
